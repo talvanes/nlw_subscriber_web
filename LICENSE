@@ -1,0 +1,86 @@
+# Attribution-Based Free Use License
+
+Version 1.0
+
+Copyright (c) 2025 NLW React Project Contributors
+
+## Terms and Conditions
+
+### 1. Grant of License
+
+Subject to the terms of this License, the copyright holder grants you a worldwide, royalty-free, non-exclusive license to:
+
+- **Use** - Run and use the Software for any purpose, including commercial purposes
+- **Study** - Access and study the source code to understand how the Software works
+- **Modify** - Create derivative works based on the Software
+- **Distribute** - Redistribute copies of the original Software or your modifications
+
+### 2. Attribution Requirement
+
+The above rights are granted provided that you meet the following attribution requirements:
+
+**a) Source Code Distribution**
+If you distribute the Software in source code form, you must:
+- Retain all original copyright notices
+- Include a copy of this License
+- Clearly indicate any modifications made to the original Software
+- Display the following attribution in a prominent location:
+
+```
+This software includes code from the NLW React - CodeCraft Summit 2025 project.
+Original work Copyright (c) 2025 NLW React Project Contributors.
+https://github.com/rocketseat-education/nlw-react
+```
+
+**b) Compiled or Object Code Distribution**
+If you distribute the Software in compiled or object code form, you must:
+- Include the attribution notice in the documentation, about screen, or any other reasonable location visible to users
+- Provide a link to the original source code repository if technically feasible
+
+**c) Derivative Works**
+If you create derivative works based on this Software, you must:
+- Clearly indicate that your work is derived from this Software
+- Include attribution to the original authors as specified above
+- Not use the names of the original authors or project to endorse or promote your derivative work without prior written permission
+
+### 3. Scope of Attribution
+
+The attribution must include:
+- The project name: "NLW React - CodeCraft Summit 2025"
+- The copyright notice: "Copyright (c) 2025 NLW React Project Contributors"
+- A link to the original repository (when distributed online)
+
+### 4. No Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+### 5. Compatibility
+
+This License is compatible with and may be used alongside other open source licenses, provided that the attribution requirements of this License are satisfied.
+
+### 6. Termination
+
+This License and the rights granted hereunder will terminate automatically upon any breach by you of the terms of this License. Upon termination, you must cease all use, modification, and distribution of the Software.
+
+### 7. Miscellaneous
+
+- If any provision of this License is held to be unenforceable, the remaining provisions shall continue in full force and effect
+- This License represents the complete agreement concerning the subject matter hereof
+- The failure of the copyright holder to exercise any right or remedy under this License shall not constitute a waiver of that right or remedy
+
+---
+
+## Summary (Not Part of License)
+
+| Permission | Condition | Limitation |
+|------------|-----------|------------|
+| ✅ Commercial use | ⚠️ License and copyright notice | ❌ Liability |
+| ✅ Modification | ⚠️ Attribution required | ❌ Warranty |
+| ✅ Distribution | ⚠️ State changes | ❌ Trademark use |
+| ✅ Private use | ⚠️ Same license | |
+
+**In plain terms:** You can do anything you want with this software, including using it commercially and modifying it, as long as you credit the original authors and include this license. The authors are not responsible for any problems that arise from using this software.
+
+---
+
+For questions about this license, please contact the project maintainers.
